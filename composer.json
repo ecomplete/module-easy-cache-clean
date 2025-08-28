@@ -1,5 +1,5 @@
 {
-    "name": "redchamps/module-easy-cache-clean",
+    "name": "ecomplete/module-easy-cache-clean",
     "description": "Clean invalidated cache(s) easily in a Magento 2 store",
     "type": "magento2-module",
     "keywords": [
